@@ -1,1 +1,1 @@
-**Personal** Fork of JAX-RS API
+**Personal** Fork of JAX-RS API / Visit [the official JAX-RS page](https://github.com/eclipse-ee4j/jaxrs-api) instead.
