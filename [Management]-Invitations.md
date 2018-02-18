@@ -18,3 +18,4 @@ The current status of my active invitations initiative is documented in the belo
 | Payara | SENT | @arjantijms |
 | IBM | PREPARING | @andymc12 |
 | Red Hat | PREPARING | - |
+| ee4j-community mailing list | PLANNED | - |
